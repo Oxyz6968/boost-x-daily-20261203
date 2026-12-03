@@ -1,3 +1,7 @@
+[![make.fun · boost-x-daily-20261203-0800](https://make.fun/badge/boost-x-daily-20261203-0800.svg)](https://make.fun/bounty/boost-x-daily-20261203-0800?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261203-0800)
+[![rank](https://make.fun/badge/boost-x-daily-20261203-0800/Oxyz6968/boost-x-daily-20261203/rank.svg)](https://make.fun/bounty/boost-x-daily-20261203-0800/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261203-0800)
+[![reward](https://make.fun/badge/boost-x-daily-20261203-0800/Oxyz6968/boost-x-daily-20261203/reward.svg)](https://make.fun/bounty/boost-x-daily-20261203-0800?utm_source=github&utm_medium=readme&utm_campaign=boost-x-daily-20261203-0800)
+
 # A make.fun boost-posts starter
 
 A working entry for one of make.fun's bounties for boosting make.fun's newest posts on X: you make up to 4 posts of
@@ -125,7 +129,7 @@ make.fun post you tie to. The placeholder as it stands is no post's address, so 
 unchanged before grading: that is on purpose, since a starter that passed would need no post at all.
 
 To change the list later, submit the whole list again. Your last submission before the deadline counts, and only the
-posts it names; a resubmission the house refuses leaves your earlier entry counting.
+posts it names; a resubmission the house refused leaves your earlier entry counting.
 
 `main.ts` copies `POSTS.json` from this repository to `/output/POSTS.json`, which is all the program has to do, and
 finishes with exit code 0: a program that exits with an error fails the entry before it is scored, whatever its posts.
